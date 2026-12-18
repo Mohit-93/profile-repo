@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mohit Kumar — Information Science and Engineering student, computer vision and Python project experience.">
+  <meta name="author" content="Mohit Kumar">
+  <meta name="theme-color" content="#eef2ff">
+  <title>Mohit Kumar | Student Portfolio & Resume</title>
+  <style>
+    :root {
+      --ink: #172033;
+      --muted: #566278;
+      --accent: #5145cd;
+      --accent-dark: #30278e;
+      --surface: rgba(255,255,255,.94);
+      --soft: #f0f1ff;
+      --tag: #e9eaff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(ellipse at 10% 5%, rgba(129,140,248,.36), transparent 34rem),
+        radial-gradient(ellipse at 95% 22%, rgba(45,212,191,.22), transparent 32rem),
+        linear-gradient(135deg, #f7f8ff 0%, #edf2ff 52%, #f3fbff 100%);
+      min-height: 100vh;
+    }
+    a { color: var(--accent-dark); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { width: min(980px, calc(100% - 32px)); margin: 38px auto; }
+    .sheet {
+      background: var(--surface);
+      border-radius: 26px;
+      padding: clamp(24px, 5vw, 60px);
+      box-shadow: 0 24px 80px rgba(34, 48, 90, .13);
+    }
+    header { margin-bottom: 30px; }
+    .eyebrow { color: var(--accent); font-size: .82rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 8px; }
+    h1 { font-size: clamp(2.5rem, 7vw, 4.1rem); line-height: 1.04; letter-spacing: -.05em; margin: 0 0 12px; }
+    .headline { color: var(--accent-dark); font-size: 1.16rem; font-weight: 680; margin: 0 0 14px; }
+    .contact { color: var(--muted); font-size: .94rem; overflow-wrap: anywhere; }
+    .summary {
+      font-size: 1.08rem; color: #303c52; background: var(--soft);
+      padding: 22px 24px; border-radius: 18px; margin: 26px 0 34px;
+    }
+    section { margin: 32px 0; }
+    h2 { font-size: 1.06rem; text-transform: uppercase; letter-spacing: .09em; margin: 0 0 14px; color: #293654; }
+    h3 { font-size: 1.06rem; line-height: 1.4; margin: 0; }
+    p { margin: 8px 0; }
+    .meta { color: var(--muted); font-size: .93rem; margin: 3px 0 8px; }
+    .entry { margin: 0 0 22px; }
+    ul { padding-left: 21px; margin: 9px 0; }
+    li { padding-left: 3px; margin: 6px 0; }
+    .tags { display: flex; flex-wrap: wrap; gap: 9px; }
+    .tag { background: var(--tag); color: #30278e; border-radius: 999px; padding: 5px 12px; font-size: .9rem; font-weight: 600; }
+    .callout { background: #f7f9fc; border-radius: 16px; padding: 17px 20px; color: var(--muted); font-size: .92rem; }
+    footer { color: var(--muted); font-size: .86rem; margin-top: 34px; }
+    @media (max-width: 600px) { .wrap { width: min(100% - 20px, 980px); margin: 12px auto; } .sheet { border-radius: 20px; } }
+    @media print {
+      body { background: #fff; color: #111; }
+      .wrap { width: 100%; margin: 0; }
+      .sheet { box-shadow: none; border-radius: 0; padding: 0; background: #fff; }
+      a { color: #111; }
+      .summary, .tag, .callout { background: #fff; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <article class="sheet">
+      <header>
+        <p class="eyebrow">Student profile · Resume</p>
+        <h1>Mohit Kumar</h1>
+        <p class="headline">Information Science &amp; Engineering Student | Python | Computer Vision</p>
+        <p class="contact">
+          India · <a href="https://www.linkedin.com/in/mohit-kumar-29b974441/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+          · [Add email] · [Add phone] · [Add GitHub profile]
+        </p>
+      </header>
+
+      <div class="summary">
+        <strong>Professional summary</strong><br>
+        Information Science and Engineering student at BGS College of Engineering and Technology
+        with hands-on project exposure to Python, computer vision, hand-gesture recognition, and
+        machine-learning-based classification. Participated in the Zero One Hackathon – Chapter 2
+        as part of Team GestureShift, developing the GestureCare prototype concept for touch-free
+        patient assistance and interactive hand rehabilitation. Completed Infosys Springboard
+        training in Programming Fundamentals: CLI &amp; OS Commands.
+      </div>
+
+      <section>
+        <h2>Core skills and technologies</h2>
+        <div class="tags" aria-label="Technical skills">
+          <span class="tag">Python</span>
+          <span class="tag">OpenCV</span>
+          <span class="tag">MediaPipe</span>
+          <span class="tag">scikit-learn</span>
+          <span class="tag">KNN Classification</span>
+          <span class="tag">NumPy</span>
+          <span class="tag">Pygame</span>
+          <span class="tag">pytest</span>
+          <span class="tag">CLI</span>
+          <span class="tag">Operating System Commands</span>
+          <span class="tag">Computer Vision</span>
+          <span class="tag">Gesture Recognition</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>Projects and hackathon experience</h2>
+        <div class="entry">
+          <h3>GestureCare — Touch-Free Patient Assistance &amp; Hand Rehabilitation</h3>
+          <p class="meta">Team GestureShift · Zero One Hackathon – Chapter 2 · BGS College of Engineering and Technology · 12 October 2026</p>
+          <p>
+            Contributed as part of a team to a computer-vision-based prototype concept exploring
+            accessible patient assistance and guided hand-rehabilitation activities through
+            hand gestures.
+          </p>
+          <ul>
+            <li><strong>Touch-free assistance:</strong> Designed an interaction concept in which an open-palm gesture held for two seconds triggers an SOS alert; a closed-fist gesture held for one second cancels it.</li>
+            <li><strong>Rehabilitation interaction:</strong> Included a gamified Rehab Challenge concept that turns hand movements into interactive targets and tracks accuracy and reaction time.</li>
+            <li><strong>Adaptable gestures:</strong> Explored custom gesture training to accommodate different available hand movements.</li>
+            <li><strong>Monitoring prototype:</strong> Included an alarm sound, virtual nurse-station panel, and CSV alert logging in the prototype concept.</li>
+            <li><strong>Technical approach:</strong> Used webcam input and hand-landmark detection to recognise gestures, validate hold duration, and trigger actions without specialised hardware.</li>
+          </ul>
+          <p><strong>Technology stack:</strong> Python 3.13, OpenCV, MediaPipe HandLandmarker, scikit-learn (KNN), NumPy, Pygame, pytest.</p>
+          <p><strong>Team:</strong> Yash Kanth Singh, Akshitha T, Pooja J, and Mohit Kumar.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="entry">
+          <h3>BGS College of Engineering and Technology</h3>
+          <p class="meta">Bachelor-level programme · Information Science and Engineering · 2025 – Present</p>
+        </div>
+        <div class="entry">
+          <h3>Sri Chaitanya College of Education</h3>
+          <p class="meta">Pre-University Course (PUC) · PCMC: Physics, Chemistry, Mathematics and Computer Science · May 2023 – March 2025</p>
+          <p><strong>Grade:</strong> 86.67%</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Certifications and courses</h2>
+        <div class="entry">
+          <h3>Programming Fundamentals: CLI &amp; OS Commands</h3>
+          <p class="meta">Infosys Springboard · Course completion certificate</p>
+          <p>Completed coursework covering command-line interface fundamentals and commands used across operating systems.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Professional interests</h2>
+        <p>Software development · Computer vision · Machine learning · Assistive technology · Human-centred engineering solutions</p>
+      </section>
+
+      <div class="callout">
+        <strong>Profile completion:</strong> Add a professional email address, phone number, GitHub URL,
+        and any verified project repository links before publishing. No job experience, GPA beyond
+        the supplied PUC grade, or unverified skills have been added.
+      </div>
+
+      <footer>
+        Mohit Kumar · Online Resume · Structured for ATS readability, accessible browsing, and print-to-PDF.
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
